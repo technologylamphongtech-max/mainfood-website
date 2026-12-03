@@ -1,0 +1,27 @@
+DANH SÁCH ẢNH CẦN THÊM VÀO THƯ MỤC images/
+(đặt đúng tên file, định dạng .jpg; ảnh sẽ tự hiện vào đúng vị trí)
+
+TRANG CHỦ (index.html)
+  hero.jpg               Ảnh lớn đầu trang (ngang, ~1600x1000)
+  gioi-thieu-1.jpg ... gioi-thieu-4.jpg   4 ảnh bếp / nguyên liệu / đóng gói / món ăn (vuông ~800x800)
+  mon-com-van-phong.jpg  mon-banh-mi.jpg  mon-gia-dinh.jpg  mon-tiec.jpg   (ngang ~800x600)
+  blog-vani.jpg  blog-trung.jpg  blog-fondant.jpg (dùng chung với trang Blog)
+
+GIỚI THIỆU (gioi-thieu.html)
+  doi-ngu.jpg            Ảnh đội ngũ hoặc bếp (ngang ~1200x900)
+
+THỰC ĐƠN (thuc-don.html)
+  com-suon-nuong.jpg  com-ga-xoi-mo.jpg  com-van-phong.jpg
+  banh-mi-thit-nuong.jpg  cupcake-vani.jpg  banh-socola.jpg
+  thit-kho-tau.jpg  canh-chua-ca.jpg  combo-gia-dinh.jpg      (ngang ~800x600)
+
+KHUYẾN MÃI (khuyen-mai.html)
+  km-combo-gia-dinh.jpg  km-com-van-phong.jpg  km-banh-mi.jpg  km-giao-hang.jpg
+
+BLOG (blog.html)
+  blog-vani.jpg  blog-trung.jpg  blog-fondant.jpg  blog-tinh-chat.jpg  blog-socola.jpg  blog-cupcake.jpg
+
+LIÊN HỆ (lien-he.html)
+  Bản đồ: mở lien-he.html, tìm phần <div class="map"> và dán mã nhúng Google Maps vào.
+
+Khi chưa có ảnh, ô ảnh hiển thị màu nền; thêm file đúng tên là ảnh thật hiện ngay, không cần sửa code.
