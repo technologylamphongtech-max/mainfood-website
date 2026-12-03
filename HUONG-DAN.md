@@ -45,6 +45,12 @@ và trong `SITE`. Nếu đổi, dùng tìm & thay thế (VD trong VS Code: Ctrl+
 **Câu hỏi thường gặp** – trong `lien-he.html` có 2 câu đang để trong chú thích `<!-- -->`
 vì chưa có số liệu; điền rồi bỏ dấu chú thích để hiện.
 
+## Ảnh
+Ảnh hiện tại là **ảnh minh hoạ** miễn phí từ Pexels (nguồn từng ảnh: `images/NGUON-ANH.txt`),
+không phải món thật của MainFood. Web đang hiện ghi chú "Ảnh minh hoạ".
+Khi có ảnh thật: chép đè vào `images/` **đúng tên file cũ**, nén dưới ~300 KB,
+rồi đặt `anhMinhHoa: false` trong `js/data.js` để tắt ghi chú.
+
 ## Biểu mẫu đặt món
 Website tĩnh không có máy chủ, nên khi khách bấm "Gửi yêu cầu", máy khách sẽ mở ứng dụng email
 với thư soạn sẵn gửi tới mainfoodvietnam@gmail.com. Muốn nhận đơn tự động (không cần khách

@@ -11,7 +11,10 @@
 window.SITE = {
   hotlines: ["0868 366 399", "0962 581 333"],
   email: "mainfoodvietnam@gmail.com",
-  diaChi: "",            // VD: "123 Đường ABC, Quận X, TP. Hà Nội" – để trống thì ẩn
+  // true: ảnh đang là ảnh minh hoạ (Pexels) → hiện ghi chú "Ảnh minh hoạ".
+  // Đổi thành false khi đã thay toàn bộ bằng ảnh thật của MainFood.
+  anhMinhHoa: true,
+  diaChi: "",          // VD: "123 Đường ABC, Quận X, TP. Hà Nội" – để trống thì ẩn
   banDo: "",             // Link nhúng Google Maps (chỉ phần src="..."), để trống thì ẩn bản đồ
   gioMoCua: [
     { ngay: "Thứ 2 – Thứ 6", gio: "8:00 – 20:30" },

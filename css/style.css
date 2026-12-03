@@ -408,6 +408,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hours .t { color: #fff; font-weight: 600; }
 .footer-bottom { margin-top: 64px; padding: 24px 0; border-top: 1px solid rgba(255, 255, 255, .1); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
+/* ---------- Ghi chú ảnh minh hoạ (SITE.anhMinhHoa) ---------- */
+.footer-bottom .img-note { width: 100%; font-size: 13px; opacity: .7; }
+.footer-bottom .img-note a { text-decoration: underline; }
+.demo-img .detail .media::after {
+  content: "Ảnh minh hoạ"; position: absolute; right: 14px; bottom: 14px; padding: 4px 10px; border-radius: 999px;
+  background: rgba(36, 24, 17, .6); color: #fff; font-size: 12px; font-weight: 500;
+}
+
 /* ---------- Thanh gọi nhanh trên điện thoại ---------- */
 .mobile-bar { display: none; }
 

@@ -207,6 +207,15 @@
       else el.hidden = true;
     });
     $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    if (S.anhMinhHoa) {
+      document.body.classList.add("demo-img");
+      $$(".footer-bottom").forEach(function (el) {
+        var s = document.createElement("span");
+        s.className = "img-note";
+        s.innerHTML = 'Hình ảnh trên website là ảnh minh hoạ từ <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.';
+        el.appendChild(s);
+      });
+    }
   }
 
   /* ---------- Biểu mẫu đặt món: mở email soạn sẵn gửi MainFood ---------- */
