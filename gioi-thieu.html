@@ -5,117 +5,137 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Giới thiệu | MainFood Việt Nam</title>
   <meta name="description" content="Câu chuyện, giá trị cốt lõi và quy trình chế biến của MainFood Việt Nam.">
+  <meta name="theme-color" content="#fbf7f0">
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = "js";</script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Bỏ qua điều hướng</a>
   <header class="site-header">
-    <a class="logo" href="index.html" aria-label="MainFood – Trang chủ"><img src="images/logo.png" alt="MainFood"></a>
-    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
-      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-    </button>
-    <nav class="site-nav" id="nav" aria-label="Điều hướng chính">
-      <a href="index.html">Trang chủ</a>
-      <a href="gioi-thieu.html" class="active">Giới thiệu</a>
-      <a href="thuc-don.html">Thực đơn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"></path></svg></a>
-      <a href="khuyen-mai.html">Khuyến mãi</a>
-      <a href="blog.html">Blog</a>
-      <a href="lien-he.html">Liên hệ</a>
-    </nav>
-    <a class="header-cta" href="lien-he.html">
-      <span class="ring"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"></path></svg></span>
-      <span><span class="label">Đặt hàng ngay</span><span class="phone">0868 366 399 – 0962 581 333</span></span>
-    </a>
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MainFood – Trang chủ"><img src="images/logo.png" alt="MainFood" width="120" height="46"></a>
+      <nav class="site-nav" id="nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="gioi-thieu.html" class="active" aria-current="page">Giới thiệu</a>
+        <a href="thuc-don.html">Thực đơn</a>
+        <a href="khuyen-mai.html">Khuyến mãi</a>
+        <a href="blog.html">Blog</a>
+        <a href="lien-he.html">Liên hệ</a>
+        <a class="btn btn-primary nav-call" href="tel:0868366399"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg>Gọi đặt món 0868 366 399</a>
+      </nav>
+      <a class="btn btn-primary header-call" href="tel:0868366399" aria-label="Gọi đặt món 0868 366 399"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg><span>0868 366 399</span></a>
+      <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Mở menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </header>
 
-  <section class="page-hero container">
-    <div class="inner">
-      <h1>Giới thiệu</h1>
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Trang chủ</a><span class="dash" aria-hidden="true"></span><span>Giới thiệu</span></nav>
-    </div>
-  </section>
-
-  <section class="split container">
-    <div class="copy">
-      <span class="eyebrow">Câu chuyện MainFood</span>
-      <h2>Từ căn bếp nhỏ đến bữa ăn của hàng nghìn gia đình</h2>
-      <p>MainFood Việt Nam ra đời với mong muốn mang đến những bữa ăn sạch, tiện lợi nhưng vẫn giữ trọn hương vị nhà làm. Chúng tôi chọn nguyên liệu từ các nhà cung cấp uy tín, kiểm soát từng khâu sơ chế – chế biến – đóng gói để mỗi phần ăn đến tay khách hàng đều an toàn và ngon miệng.</p>
-      <p>[Bổ sung năm thành lập, địa chỉ bếp và câu chuyện riêng của MainFood tại đây.]</p>
-    </div>
-    <div class="img big" style="background-image:url('images/doi-ngu.jpg')" role="img" aria-label="doi-ngu.jpg"></div>
-  </section>
-
-  <section class="section cream container">
-    <div class="section-head" style="justify-content:center;text-align:center">
-      <div class="text" style="align-items:center"><span class="eyebrow">Giá trị cốt lõi</span><h2 class="section-title">Điều chúng tôi cam kết</h2></div>
-    </div>
-    <div class="grid grid-3">
-      <div class="value"><span class="icon"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg></span><h3>Sạch từ nguồn</h3><p>Nguyên liệu có nguồn gốc rõ ràng, nhập mới mỗi ngày, không dùng phụ gia không cần thiết.</p></div>
-      <div class="value"><span class="icon gold"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4a0e10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></span><h3>Chuẩn vị, đúng giờ</h3><p>Công thức chuẩn hoá, bếp nấu theo khung giờ để món ăn đến nơi vẫn nóng và đúng vị.</p></div>
-      <div class="value"><span class="icon dark"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></span><h3>Tận tâm phục vụ</h3><p>Lắng nghe từng góp ý, hỗ trợ đổi món, điều chỉnh khẩu phần theo nhu cầu của khách.</p></div>
-    </div>
-  </section>
-
-  <section class="section container">
-    <div class="section-head"><div class="text"><span class="eyebrow">Quy trình</span><h2 class="section-title">Món ăn đến tay bạn như thế nào</h2></div></div>
-    <div class="grid grid-4">
-      <div class="step"><span class="num">01</span><h3>Chọn nguyên liệu</h3><p>Nhập hàng sáng sớm, kiểm tra độ tươi trước khi vào bếp.</p></div>
-      <div class="step"><span class="num">02</span><h3>Sơ chế &amp; chế biến</h3><p>Bếp tách khu sống – chín, nấu theo công thức chuẩn.</p></div>
-      <div class="step"><span class="num">03</span><h3>Đóng gói</h3><p>Hộp an toàn thực phẩm, dán nhãn món và hướng dẫn bảo quản.</p></div>
-      <div class="step"><span class="num">04</span><h3>Giao tận nơi</h3><p>Giao đúng khung giờ đã hẹn, hỗ trợ ngay qua hotline nếu cần.</p></div>
-    </div>
-  </section>
-
-  <section class="band container">
-    <div class="text"><h2>Bạn muốn đặt món hôm nay?</h2><p>Gọi 0868 366 399 – 0962 581 333 hoặc gửi mail tới mainfoodvietnam@gmail.com</p></div>
-    <a class="btn btn-gold" href="lien-he.html">Liên hệ ngay</a>
-  </section>
-
-  <footer class="site-footer container" id="lien-he">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <img src="images/logo-white.png" alt="MainFood">
-        <p class="about">MainFood Việt Nam – thực phẩm sạch, món ăn tươi ngon mỗi ngày. Chúng tôi chọn nguyên liệu kỹ lưỡng để mỗi bữa ăn của bạn luôn trọn vị.</p>
-        <div class="socials">
-            <a href="#" aria-label="Facebook"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1Z"></path></svg></a>
-            <a href="#" aria-label="Zalo">Zalo</a>
-            <a href="#" aria-label="YouTube"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2c-.2-1.4-1-2.2-2.4-2.4C17.6 5.5 12 5.5 12 5.5s-5.6 0-7.6.3C3 6 2.2 6.8 2 8.2 1.7 10 1.7 12 1.7 12s0 2 .3 3.8c.2 1.4 1 2.2 2.4 2.4 2 .3 7.6.3 7.6.3s5.6 0 7.6-.3c1.4-.2 2.2-1 2.4-2.4.3-1.8.3-3.8.3-3.8s0-2-.3-3.8ZM10 15V9l5.2 3L10 15Z"></path></svg></a>
-            <a href="#" aria-label="Instagram"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg></a>
-          </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Trang chủ</a><span class="sep">/</span><span>Giới thiệu</span></nav>
+        <h1 class="h-xl">Giới thiệu</h1>
+        <p class="lead">Câu chuyện, giá trị và quy trình phía sau mỗi bữa ăn MainFood.</p>
       </div>
-      <div class="footer-col">
-        <h4>Công ty</h4>
-        <a class="link" href="gioi-thieu.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Giới thiệu</a>
-        <a class="link" href="thuc-don.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Thực đơn</a>
-        <a class="link" href="khuyen-mai.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Khuyến mãi</a>
-        <a class="link" href="blog.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Blog</a>
-        <a class="link" href="lien-he.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Hệ thống cửa hàng</a>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">Câu chuyện MainFood</span>
+          <h2 class="h-lg">Từ căn bếp nhỏ đến bữa ăn của hàng nghìn gia đình</h2>
+          <p>MainFood Việt Nam ra đời với mong muốn mang đến những bữa ăn sạch, tiện lợi nhưng vẫn giữ trọn hương vị nhà làm. Chúng tôi chọn nguyên liệu từ các nhà cung cấp uy tín, kiểm soát từng khâu sơ chế – chế biến – đóng gói để mỗi phần ăn đến tay khách hàng đều an toàn và ngon miệng.</p>
+          <!-- Bổ sung năm thành lập, địa chỉ bếp và câu chuyện riêng của MainFood tại đây (bỏ dấu chú thích khi đã có nội dung):
+          <p>...</p> -->
+        </div>
+        <div class="media story-img reveal d1"><img src="images/doi-ngu.jpg" alt="Đội ngũ bếp MainFood" loading="lazy" decoding="async" onerror="this.remove()"></div>
       </div>
-      <div class="footer-col">
-        <h4>Liên hệ</h4>
-        <a class="contact" href="tel:0868366399"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"></path></svg><span>Hotline: <strong>0868 366 399</strong><br>Hotline: <strong>0962 581 333</strong></span></a>
-        <a class="contact" href="mailto:mainfoodvietnam@gmail.com"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m2 7 10 7 10-7"></path></svg><span>Mail: <strong>mainfoodvietnam@gmail.com</strong></span></a>
-        <a class="link" href="lien-he.html"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Đặt bàn / Đặt hàng</a>
-        <a class="link" href="lien-he.html#faq"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="3"><path d="m9 6 6 6-6 6"></path></svg>Câu hỏi thường gặp</a>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <div class="text"><span class="eyebrow">Giá trị cốt lõi</span><h2 class="h-lg">Điều chúng tôi cam kết</h2></div>
+          
+        </div>
+        <div class="grid grid-3">
+          <div class="value reveal"><span class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span><h3>Sạch từ nguồn</h3><p>Nguyên liệu có nguồn gốc rõ ràng, nhập mới mỗi ngày, không dùng phụ gia không cần thiết.</p></div>
+          <div class="value reveal d1"><span class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Chuẩn vị, đúng giờ</h3><p>Công thức chuẩn hoá, bếp nấu theo khung giờ để món ăn đến nơi vẫn nóng và đúng vị.</p></div>
+          <div class="value reveal d2"><span class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><h3>Tận tâm phục vụ</h3><p>Lắng nghe từng góp ý, hỗ trợ đổi món, điều chỉnh khẩu phần theo nhu cầu của khách.</p></div>
+        </div>
       </div>
-      <div class="footer-col">
-        <h4>Giờ mở cửa</h4>
-        <div class="hours"><span class="d">Thứ 2 – Thứ 6</span><span class="t">8:00 – 20:30</span></div>
-        <div class="hours"><span class="d">Thứ 7 – Chủ nhật</span><span class="t">10:00 – 20:30</span></div>
-        <a class="btn btn-gold btn-sm" href="tel:0868366399" style="align-self:flex-start;margin-top:8px">Gọi đặt hàng</a>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="text"><span class="eyebrow">Quy trình</span><h2 class="h-lg">Món ăn đến tay bạn như thế nào</h2></div>
+          
+        </div>
+        <div class="grid grid-4 steps">
+          <div class="step reveal"><span class="num">01</span><h3>Chọn nguyên liệu</h3><p>Nhập hàng sáng sớm, kiểm tra độ tươi trước khi vào bếp.</p></div>
+          <div class="step reveal d1"><span class="num">02</span><h3>Sơ chế &amp; chế biến</h3><p>Bếp tách khu sống – chín, nấu theo công thức chuẩn.</p></div>
+          <div class="step reveal d2"><span class="num">03</span><h3>Đóng gói</h3><p>Hộp an toàn thực phẩm, dán nhãn món và hướng dẫn bảo quản.</p></div>
+          <div class="step reveal d3"><span class="num">04</span><h3>Giao tận nơi</h3><p>Giao đúng khung giờ đã hẹn, hỗ trợ ngay qua hotline nếu cần.</p></div>
+        </div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <span>Copyright © 2026 MainFood Việt Nam. All rights reserved.</span>
-      <div class="links">
-        <a href="#"><span class="sq"></span>Chính sách bảo mật</a>
-        <a href="#"><span class="sq"></span>Điều khoản sử dụng</a>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta reveal">
+          <div><h2 class="h-lg">Bạn muốn đặt món hôm nay?</h2><p>Gọi 0868 366 399 – 0962 581 333 hoặc gửi mail tới mainfoodvietnam@gmail.com</p></div>
+          <div class="actions"><a class="btn btn-light" href="tel:0868366399"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg>Gọi 0868 366 399</a><a class="btn btn-outline-light" href="lien-he.html#dat-hang">Gửi yêu cầu đặt món</a></div>
+        </div>
+      </div>
+    </section>
+    <div style="height:72px"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="images/logo-white.png" alt="MainFood" loading="lazy">
+          <p>MainFood Việt Nam – thực phẩm sạch, món ăn tươi ngon mỗi ngày. Chúng tôi chọn nguyên liệu kỹ lưỡng để mỗi bữa ăn của bạn luôn trọn vị.</p>
+          <div data-socials-wrap><div class="socials" data-site-socials></div></div>
+        </div>
+        <div class="footer-col">
+          <h4>Khám phá</h4>
+          <a href="gioi-thieu.html">Giới thiệu</a>
+          <a href="thuc-don.html">Thực đơn</a>
+          <a href="khuyen-mai.html">Khuyến mãi</a>
+          <a href="blog.html">Blog</a>
+          <a href="lien-he.html#faq">Câu hỏi thường gặp</a>
+        </div>
+        <div class="footer-col">
+          <h4>Liên hệ</h4>
+          <div class="row"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg><span>Hotline: <a href="tel:0868366399"><strong>0868 366 399</strong></a><br>Hotline: <a href="tel:0962581333"><strong>0962 581 333</strong></a></span></div>
+          <div class="row"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><a href="mailto:mainfoodvietnam@gmail.com"><strong>mainfoodvietnam@gmail.com</strong></a></div>
+          <div class="row" data-site-address><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-v></span></div>
+        </div>
+        <div class="footer-col">
+          <h4>Giờ mở cửa</h4>
+          <div class="hours"><span>Thứ 2 – Thứ 6</span><span class="t">8:00 – 20:30</span></div>
+          <div class="hours"><span>Thứ 7 – Chủ nhật</span><span class="t">10:00 – 20:30</span></div>
+          <a class="btn btn-primary btn-sm" href="tel:0868366399" style="align-self:flex-start;margin-top:10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg>Gọi đặt món</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> MainFood Việt Nam. All rights reserved.</span>
+        <span>Hotline 0868 366 399 – 0962 581 333</span>
       </div>
     </div>
   </footer>
 
+  <nav class="mobile-bar" aria-label="Thao tác nhanh">
+    <a class="primary" href="tel:0868366399"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.36 1.78.7 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.34 1.71.58 2.61.7A2 2 0 0 1 22 16.92z"/></svg>Gọi ngay</a>
+    <a href="thuc-don.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>Thực đơn</a>
+    <a href="lien-he.html#dat-hang"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Đặt món</a>
+  </nav>
 </body>
 </html>
