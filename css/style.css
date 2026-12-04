@@ -1,20 +1,20 @@
 /* =========================================================
    MainFood – Modern Premium Food
-   Nền kem sáng · chữ nâu đậm · điểm nhấn cam đất
+   Nền kem sáng · chữ nâu đậm · điểm nhấn đỏ đô (theo logo)
    ========================================================= */
 :root {
   --bg: #fbf7f0;          /* trắng ngà */
   --bg-2: #f4ecdf;        /* kem nhạt */
   --surface: #ffffff;
-  --ink: #2b1d16;         /* nâu đậm – chữ chính */
+  --ink: #2b1a17;         /* nâu đậm – chữ chính */
   --ink-2: #5b4a3f;       /* chữ phụ */
   --muted: #8a786b;
   --line: #e9dece;
-  --accent: #b9512a;      /* cam đất – nút đặt hàng, ưu đãi */
-  --accent-d: #9a3f1d;
-  --accent-soft: #f7e6da;
+  --accent: #8e1f23;      /* đỏ đô – màu logo, nút đặt hàng, ưu đãi */
+  --accent-d: #711719;    /* đúng màu nền logo */
+  --accent-soft: #f6e3e0;
   --gold: #c99a4b;
-  --dark: #241811;        /* footer */
+  --dark: #2a1314;        /* footer – nâu đỏ sẫm */
   --radius: 18px;
   --radius-sm: 12px;
   --shadow: 0 1px 2px rgba(43, 29, 22, .04), 0 8px 24px rgba(43, 29, 22, .06);
@@ -71,8 +71,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transition: background-color .2s, color .2s, border-color .2s, transform .2s, box-shadow .2s;
 }
 .btn svg { flex: none; }
-.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(185, 81, 42, .25); }
-.btn-primary:hover { background: var(--accent-d); transform: translateY(-2px); box-shadow: 0 12px 26px rgba(185, 81, 42, .3); }
+.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(142, 31, 35, .25); }
+.btn-primary:hover { background: var(--accent-d); transform: translateY(-2px); box-shadow: 0 12px 26px rgba(142, 31, 35, .3); }
 .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
 .btn-ghost:hover { background: var(--ink); color: #fff; }
 .btn-light { background: #fff; color: var(--ink); }
@@ -97,7 +97,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 20px rgba(43, 29, 22, .05); }
 .header-inner { height: var(--header-h); display: flex; align-items: center; gap: 28px; }
-.logo img { height: 46px; width: auto; }
+.logo img { height: 56px; width: 56px; border-radius: 50%; box-shadow: 0 4px 12px rgba(113, 23, 25, .22); }
 .site-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .site-nav a {
   position: relative; padding: 10px 14px; border-radius: 999px;
@@ -181,7 +181,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .checklist li { display: flex; gap: 12px; align-items: flex-start; font-weight: 500; }
 .checklist li::before {
   content: ""; flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%;
-  background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b9512a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center / 13px no-repeat;
+  background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e1f23' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center / 13px no-repeat;
 }
 
 /* ---------- Danh mục ---------- */
@@ -287,7 +287,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .page-hero { padding: 56px 0 64px; background: var(--bg-2); position: relative; overflow: hidden; }
 .page-hero::after {
   content: ""; position: absolute; right: -120px; bottom: -200px; width: 460px; height: 460px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(185, 81, 42, .12), transparent 70%);
+  background: radial-gradient(circle, rgba(142, 31, 35, .12), transparent 70%);
 }
 .page-hero .container { display: flex; flex-direction: column; gap: 16px; position: relative; z-index: 1; }
 .breadcrumb { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); flex-wrap: wrap; }
@@ -370,7 +370,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transition: border-color .2s, box-shadow .2s;
 }
 .field textarea { resize: vertical; }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(185, 81, 42, .12); background: #fff; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(142, 31, 35, .12); background: #fff; }
 .form-note { font-size: 13px; color: var(--muted); }
 .form-ok { display: none; padding: 16px 18px; border-radius: 12px; background: #eaf3ea; color: #2f5a35; font-size: 15px; }
 .form-ok.show { display: block; }
@@ -398,7 +398,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .site-footer { background: var(--dark); color: rgba(255, 255, 255, .72); padding: 80px 0 0; margin-top: 0; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.3fr 1.1fr; gap: 48px; }
 .footer-col { display: flex; flex-direction: column; gap: 12px; font-size: 15px; }
-.footer-col img { height: 52px; width: auto; align-self: flex-start; margin-bottom: 6px; }
+.footer-col img { height: 76px; width: 76px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255, 255, 255, .12); align-self: flex-start; margin-bottom: 6px; }
 .footer-col h4 { color: #fff; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 6px; }
 .footer-col a:hover { color: var(--gold); }
 .footer-col .row { display: flex; gap: 10px; align-items: flex-start; }
