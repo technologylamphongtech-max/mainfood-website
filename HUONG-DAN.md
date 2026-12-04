@@ -45,6 +45,11 @@ và trong `SITE`. Nếu đổi, dùng tìm & thay thế (VD trong VS Code: Ctrl+
 **Câu hỏi thường gặp** – trong `lien-he.html` có 2 câu đang để trong chú thích `<!-- -->`
 vì chưa có số liệu; điền rồi bỏ dấu chú thích để hiện.
 
+## Pháp lý & chứng nhận
+Thông tin công ty (tên, mã số DN, trụ sở) nằm ở chân trang mọi trang và mục `#chung-nhan` trong `gioi-thieu.html`.
+Ảnh giấy chứng nhận: `images/chung-nhan-iso-22000.jpg`, `images/chung-nhan-haccp.jpg` (hiệu lực đến 15/12/2028 –
+khi gia hạn, thay ảnh và sửa ngày trong `gioi-thieu.html`, `index.html`).
+
 ## Ảnh
 Ảnh hiện tại là **ảnh minh hoạ** miễn phí từ Pexels (nguồn từng ảnh: `images/NGUON-ANH.txt`),
 không phải món thật của MainFood. Web đang hiện ghi chú "Ảnh minh hoạ".

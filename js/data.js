@@ -14,8 +14,8 @@ window.SITE = {
   // true: ảnh đang là ảnh minh hoạ (Pexels) → hiện ghi chú "Ảnh minh hoạ".
   // Đổi thành false khi đã thay toàn bộ bằng ảnh thật của MainFood.
   anhMinhHoa: true,
-  diaChi: "",          // VD: "123 Đường ABC, Quận X, TP. Hà Nội" – để trống thì ẩn
-  banDo: "",             // Link nhúng Google Maps (chỉ phần src="..."), để trống thì ẩn bản đồ
+  diaChi: "E12/29P Đường Thới Hòa, Xã Vĩnh Lộc, TP. Hồ Chí Minh",   // theo Giấy chứng nhận ĐKDN – để trống thì ẩn
+  banDo: "https://maps.google.com/maps?q=E12/29P%20%C4%90%C6%B0%E1%BB%9Dng%20Th%E1%BB%9Bi%20H%C3%B2a%2C%20V%C4%A9nh%20L%E1%BB%99c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh&output=embed",  // Link nhúng Google Maps (chỉ phần src="..."), để trống thì ẩn bản đồ
   gioMoCua: [
     { ngay: "Thứ 2 – Thứ 6", gio: "8:00 – 20:30" },
     { ngay: "Thứ 7 – Chủ nhật", gio: "10:00 – 20:30" }
