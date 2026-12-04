@@ -25,3 +25,7 @@ BLOG   ngang ~1200x800
   blog-vani.jpg  blog-trung.jpg  blog-fondant.jpg  blog-tinh-chat.jpg  blog-socola.jpg  blog-cupcake.jpg
 
 Tên ảnh của món / bài viết / khuyến mãi có thể đổi trong js/data.js (trường "anh").
+
+ĐẶC SẢN (sản phẩm được chứng nhận ISO 22000 & HACCP)
+  mon-dac-san.jpg (danh mục, dọc ~800x1000)
+  cha-bong.jpg  ruoc-ca.jpg  kho-bo.jpg  gio-chan-ga.jpg   (~1000x1000)

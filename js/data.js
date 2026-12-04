@@ -32,6 +32,7 @@ window.SITE = {
 
 /* ---------- Danh mục thực đơn ---------- */
 window.DANH_MUC = [
+  { id: "dacsan",  ten: "Đặc sản MainFood",      moTa: "Chà bông, ruốc cá, khô bò, giò chân gà – đạt ISO 22000 & HACCP.", anh: "mon-dac-san.jpg" },
   { id: "com",     ten: "Cơm & món chính",       moTa: "Suất ăn đủ chất, đổi món mỗi ngày.",       anh: "mon-com-van-phong.jpg" },
   { id: "banh",    ten: "Bánh mì & bánh ngọt",   moTa: "Nướng mới mỗi sáng, thơm giòn.",           anh: "mon-banh-mi.jpg" },
   { id: "giadinh", ten: "Món gia đình",          moTa: "Nấu sẵn, hâm nóng là dùng.",               anh: "mon-gia-dinh.jpg" },
@@ -44,16 +45,26 @@ window.DANH_MUC = [
    chiTiet: các dòng thông tin thêm ở trang chi tiết (khẩu phần, bảo quản...)
    Món trong nhóm "douong" hiển thị dạng bảng giá, không có trang chi tiết. */
 window.MON_AN = [
-  { id: "com-suon-nuong", nhom: "com", ten: "Cơm sườn nướng", gia: "", noiBat: true,
+  /* Sản phẩm thuộc phạm vi chứng nhận ISO 22000:2018 & HACCP (GOODVNA28025) */
+  { id: "cha-bong", nhom: "dacsan", ten: "Chà bông", gia: "", noiBat: true,
+    moTa: "Chà bông do MainFood sản xuất, dùng kèm cơm, cháo, xôi hoặc bánh mì.", anh: "cha-bong.jpg", chiTiet: [["Chứng nhận", "ISO 22000:2018 · HACCP"], ["Quy cách đóng gói", "Liên hệ hotline"]] },
+  { id: "ruoc-ca", nhom: "dacsan", ten: "Ruốc cá", gia: "", noiBat: true,
+    moTa: "Ruốc cá do MainFood sản xuất, ăn kèm cơm, cháo hoặc xôi.", anh: "ruoc-ca.jpg", chiTiet: [["Chứng nhận", "ISO 22000:2018 · HACCP"], ["Quy cách đóng gói", "Liên hệ hotline"]] },
+  { id: "kho-bo", nhom: "dacsan", ten: "Khô bò", gia: "", noiBat: true,
+    moTa: "Khô bò do MainFood sản xuất – món ăn vặt, nhâm nhi hay làm quà.", anh: "kho-bo.jpg", chiTiet: [["Chứng nhận", "ISO 22000:2018 · HACCP"], ["Quy cách đóng gói", "Liên hệ hotline"]] },
+  { id: "gio-chan-ga", nhom: "dacsan", ten: "Giò chân gà", gia: "", noiBat: true,
+    moTa: "Giò chân gà do MainFood sản xuất, cắt lát dùng ngay hoặc ăn kèm cơm, bánh mì.", anh: "gio-chan-ga.jpg", chiTiet: [["Chứng nhận", "ISO 22000:2018 · HACCP"], ["Quy cách đóng gói", "Liên hệ hotline"]] },
+
+  { id: "com-suon-nuong", nhom: "com", ten: "Cơm sườn nướng", gia: "",
     moTa: "Sườn ướp sả, nướng than, kèm dưa leo và canh rau.", anh: "com-suon-nuong.jpg", chiTiet: [] },
   { id: "com-ga-xoi-mo", nhom: "com", ten: "Cơm gà xối mỡ", gia: "",
     moTa: "Gà giòn da, cơm chiên nhẹ, nước mắm tỏi ớt.", anh: "com-ga-xoi-mo.jpg", chiTiet: [] },
   { id: "com-van-phong", nhom: "com", ten: "Cơm văn phòng đổi món", gia: "",
     moTa: "Thực đơn theo tuần: 1 mặn, 1 xào, 1 canh, tráng miệng.", anh: "com-van-phong.jpg", chiTiet: [] },
 
-  { id: "banh-mi-thit-nuong", nhom: "banh", ten: "Bánh mì thịt nướng", gia: "", noiBat: true,
+  { id: "banh-mi-thit-nuong", nhom: "banh", ten: "Bánh mì thịt nướng", gia: "",
     moTa: "Vỏ giòn, thịt nướng than, đồ chua và rau thơm.", anh: "banh-mi-thit-nuong.jpg", chiTiet: [] },
-  { id: "cupcake-vani", nhom: "banh", ten: "Cupcake vani", gia: "", noiBat: true,
+  { id: "cupcake-vani", nhom: "banh", ten: "Cupcake vani", gia: "",
     moTa: "Cốt bánh mềm, kem bơ vani, bán theo set 4 / 6.", anh: "cupcake-vani.jpg", chiTiet: [["Đóng gói", "Set 4 / set 6"]] },
   { id: "banh-socola", nhom: "banh", ten: "Bánh sô-cô-la không đường", gia: "",
     moTa: "Dùng chất tạo ngọt thay thế, phù hợp người ăn kiêng.", anh: "banh-socola.jpg", chiTiet: [] },
@@ -63,7 +74,7 @@ window.MON_AN = [
     chiTiet: [["Khối lượng", "Hộp 500g"], ["Bảo quản", "Ngăn mát 3 ngày"]] },
   { id: "canh-chua-ca", nhom: "giadinh", ten: "Canh chua cá (2–3 người)", gia: "",
     moTa: "Đủ rau, cá và nước dùng, đóng riêng từng phần.", anh: "canh-chua-ca.jpg", chiTiet: [["Khẩu phần", "2–3 người"]] },
-  { id: "combo-gia-dinh", nhom: "giadinh", ten: "Combo gia đình 4 người", gia: "", noiBat: true,
+  { id: "combo-gia-dinh", nhom: "giadinh", ten: "Combo gia đình 4 người", gia: "",
     moTa: "2 món mặn, 1 món xào, 1 canh, tặng tráng miệng.", anh: "combo-gia-dinh.jpg", chiTiet: [["Khẩu phần", "4 người"]] },
 
   { id: "tra-dao-cam-sa",     nhom: "douong", ten: "Trà đào cam sả",     gia: "" },

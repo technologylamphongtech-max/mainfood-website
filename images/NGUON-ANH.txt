@@ -30,3 +30,8 @@ blog-fondant.jpg  https://www.pexels.com/photo/38733137/
 blog-tinh-chat.jpg  https://www.pexels.com/photo/5441079/
 blog-socola.jpg  https://www.pexels.com/photo/6167333/
 blog-cupcake.jpg  https://www.pexels.com/photo/11644976/
+cha-bong.jpg  https://www.pexels.com/photo/31188633/  (đã cắt bỏ phần hộp có nhãn)
+ruoc-ca.jpg  https://www.pexels.com/photo/31188634/  (đã cắt bỏ phần hộp có nhãn – ảnh chà bông, minh hoạ tạm cho ruốc cá)
+kho-bo.jpg  https://www.pexels.com/photo/16571601/
+gio-chan-ga.jpg  https://www.pexels.com/photo/9834372/  (ảnh chả lụa, minh hoạ tạm cho giò chân gà)
+mon-dac-san.jpg  https://www.pexels.com/photo/16571598/
