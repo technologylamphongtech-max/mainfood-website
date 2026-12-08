@@ -12,3 +12,4 @@ cbcl-thong-so.jpg, cbcl-dac-diem.jpg, cbcl-cong-dung.jpg, cbcl-goi-y.jpg  Mục 
 chung-nhan-iso-22000.jpg, chung-nhan-haccp.jpg   Giấy chứng nhận
 ../media/cha-bong-ca-loc.mp4   Video sản phẩm (video.mp4)
 cbcl-video-poster.jpg  Ảnh chờ video (cắt ngang từ IMG_5381)
+cbcl-150g.jpg, cbcl-250g.jpg  Mục Chọn loại (ảnh sản phẩm trên Shopee)

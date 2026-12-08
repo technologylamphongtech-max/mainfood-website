@@ -664,3 +664,25 @@ body.lb-open { overflow: hidden; }
   .spec th, .spec td { padding: 12px 14px; font-size: 14px; }
   .hero .actions .btn { width: 100%; }
 }
+/* Chọn loại + Shopee */
+.btn-shopee { background: #ee4d2d; color: #fff; box-shadow: 0 8px 20px rgba(238, 77, 45, .25); }
+.btn-shopee:hover { background: #d73211; transform: translateY(-2px); }
+.section-head.center .lead { text-align: center; margin: 0 auto; }
+.picks { display: grid; grid-template-columns: repeat(2, minmax(0, 460px)); justify-content: center; gap: 32px; }
+.pick { background: var(--surface); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; }
+.pick .media { display: block; aspect-ratio: 1; }
+.pick-body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.pick .tag { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
+.pick h3 { font-family: var(--display); font-size: 26px; }
+.pick ul { display: flex; flex-direction: column; gap: 4px; margin: 0 0 8px; color: var(--ink-2); font-size: 15px; }
+.pick li::before { content: "✓"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+.pick-alt { display: flex; justify-content: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.pick-alt a { color: var(--accent); font-weight: 600; }
+.pick-alt a:hover { text-decoration: underline; }
+.picks-note { text-align: center; margin-top: 28px; }
+.order-btn.shopee .ic { background: #ee4d2d; }
+@media (max-width: 700px) { .picks { grid-template-columns: 1fr; } }
+.site-nav a { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1240px) { .site-nav a:not(.btn) { padding-left: 9px; padding-right: 9px; font-size: 14px; } .header-inner { gap: 16px; } }
+.pick-alt { flex-wrap: wrap; row-gap: 2px; }
+@media (max-width: 600px) { .pick-alt { font-size: 13px; } .pick-body { padding: 18px 18px 22px; } }
