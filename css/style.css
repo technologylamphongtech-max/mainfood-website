@@ -686,3 +686,6 @@ body.lb-open { overflow: hidden; }
 @media (min-width: 901px) and (max-width: 1240px) { .site-nav a:not(.btn) { padding-left: 9px; padding-right: 9px; font-size: 14px; } .header-inner { gap: 16px; } }
 .pick-alt { flex-wrap: wrap; row-gap: 2px; }
 @media (max-width: 600px) { .pick-alt { font-size: 13px; } .pick-body { padding: 18px 18px 22px; } }
+.price-tag { margin: -2px 0 4px; font-family: var(--display); font-size: 32px; font-weight: 700; color: #ee4d2d; line-height: 1.1; }
+.price-tag sup { font-size: .55em; margin-left: 1px; }
+.price-tag span { font-family: var(--font); font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 6px; }
