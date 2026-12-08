@@ -67,7 +67,15 @@ git add -A
 git commit -m "Cap nhat noi dung"
 git push
 ```
-Khoảng 1 phút sau trang https://technologylamphongtech-max.github.io/mainfood-website/ tự cập nhật.
+Khoảng 1 phút sau bản trên GitHub Pages (https://technologylamphongtech-max.github.io/mainfood-website/) tự cập nhật.
+
+Tên miền chính **https://mainfood.vn** chạy trên VPS (nginx, thư mục `/srv/mainfood.vn/current`,
+chứng chỉ HTTPS Let's Encrypt tự gia hạn). Sau khi commit, cập nhật VPS bằng Git Bash:
+```bash
+bash deploy.sh
+```
+Script giữ 5 bản gần nhất trong `/srv/mainfood.vn/releases/` – muốn quay lại bản cũ thì trỏ lại
+liên kết `current` tới thư mục bản trước.
 
 ## Xem thử trên máy
 ```powershell
