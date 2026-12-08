@@ -560,3 +560,107 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .grid-5 > *, .grid-5 > :nth-child(-n+2) { grid-column: auto; }
   .grid-5 > :first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
 }
+
+/* =========================================================
+   Trang một sản phẩm – Chà Bông Cá Lóc
+   ========================================================= */
+html { scroll-padding-top: calc(var(--header-h) + 12px); }
+.btn-lg { min-height: 56px; padding: 0 26px; font-size: 16px; }
+.btn-mess { background: #0a7cff; color: #fff; box-shadow: 0 8px 20px rgba(10, 124, 255, .25); }
+.btn-mess:hover { background: #0063d6; transform: translateY(-2px); }
+.header-inner > .btn-mess.header-call { margin-left: 0; }
+.site-nav { margin-left: auto; }
+.header-call { white-space: nowrap; }
+.hero .tagline { font-family: var(--display); font-style: italic; font-size: clamp(20px, 2.2vw, 26px); color: var(--accent); margin-top: -8px; }
+.hero-visual .media { aspect-ratio: 1100 / 1204; border-radius: 28px; }
+.hero-facts { gap: 18px 32px; }
+.hero-facts .v { font-size: 18px; }
+.features { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; margin-top: 4px; }
+.feature { display: flex; gap: 14px; align-items: flex-start; }
+.feature .ic { width: 46px; height: 46px; flex: none; border-radius: 14px; display: grid; place-items: center; background: var(--accent); color: #fff; }
+.feature h3 { font-size: 16px; margin-bottom: 2px; }
+.feature p { font-size: 14px; margin: 0; color: var(--ink-2); }
+.story-img { aspect-ratio: 1; }
+.spec-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.spec-copy { display: flex; flex-direction: column; gap: 20px; }
+.spec { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.spec th, .spec td { text-align: left; padding: 14px 20px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.spec tr:last-child th, .spec tr:last-child td { border-bottom: 0; }
+.spec th { width: 36%; color: var(--muted); font-weight: 500; background: var(--bg); }
+.spec td { font-weight: 600; }
+.spec td a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.spec-media .media { display: block; aspect-ratio: 1; border-radius: 24px; box-shadow: var(--shadow-lg); }
+.zoom { cursor: zoom-in; }
+.zoom:hover img { transform: scale(1.04); }
+.uses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.use { margin: 0; background: var(--surface); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.use .media { aspect-ratio: 4 / 5; }
+.use figcaption { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 4px; }
+.use figcaption strong { font-size: 17px; }
+.use figcaption span { font-size: 14px; color: var(--ink-2); }
+.video-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
+.video-grid > div:first-child { display: flex; flex-direction: column; gap: 18px; }
+.video-grid .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.video-wrap { display: flex; justify-content: center; }
+.video-wrap video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 24px; background: #000; box-shadow: var(--shadow-lg); }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.gallery .media { display: block; aspect-ratio: 1; border-radius: var(--radius); box-shadow: var(--shadow); }
+.cert-img { cursor: zoom-in; }
+.order { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; padding: 48px; border-radius: 28px; background: var(--accent); color: #fff; position: relative; overflow: hidden; }
+.order::after { content: ""; position: absolute; right: -90px; top: -90px; width: 300px; height: 300px; border-radius: 50%; border: 56px solid rgba(255, 255, 255, .07); pointer-events: none; }
+.order .eyebrow { color: #ffd9a8; }
+.order h2 { color: #fff; margin: 12px 0; }
+.order p { color: rgba(255, 255, 255, .88); }
+.order-meta { margin-top: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: rgba(255, 255, 255, .88); }
+.order-meta a:hover { text-decoration: underline; }
+.order-actions { display: flex; flex-direction: column; gap: 14px; position: relative; z-index: 1; }
+.order-btn { display: flex; align-items: center; gap: 16px; padding: 16px 22px; border-radius: 18px; background: #fff; color: var(--ink); font-size: 20px; font-weight: 700; box-shadow: 0 10px 24px rgba(0, 0, 0, .15); transition: transform .2s, box-shadow .2s; }
+.order-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0, 0, 0, .22); }
+.order-btn small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); }
+.order-btn .ic { width: 52px; height: 52px; flex: none; border-radius: 50%; display: grid; place-items: center; color: #fff; }
+.order-btn.call .ic { background: var(--accent); }
+.order-btn.mess .ic { background: #0a7cff; }
+.order-btn.fb .ic { background: #1877f2; }
+.footer-col .row { align-items: center; }
+/* Nút nổi */
+.float-cta { position: fixed; right: 22px; bottom: 22px; z-index: 70; display: flex; flex-direction: column; gap: 12px; }
+.float-cta a { position: relative; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 24px rgba(0, 0, 0, .22); transition: transform .2s; }
+.float-cta a:hover { transform: scale(1.07); }
+.float-cta .fc-mess { background: #0a7cff; }
+.float-cta .fc-call { background: var(--accent); animation: ring-pulse 2s infinite; }
+.float-cta .tip { position: absolute; right: 70px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 8px; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.float-cta a:hover .tip, .float-cta a:focus-visible .tip { opacity: 1; }
+@keyframes ring-pulse { 0% { box-shadow: 0 0 0 0 rgba(142, 31, 35, .5), 0 10px 24px rgba(0, 0, 0, .22); } 70% { box-shadow: 0 0 0 16px rgba(142, 31, 35, 0), 0 10px 24px rgba(0, 0, 0, .22); } 100% { box-shadow: 0 0 0 0 rgba(142, 31, 35, 0), 0 10px 24px rgba(0, 0, 0, .22); } }
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(20, 10, 10, .88); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 56px 16px 24px; cursor: zoom-out; }
+.lightbox img { max-width: min(1000px, 100%); max-height: calc(100vh - 120px); width: auto; border-radius: 12px; cursor: default; }
+.lb-cap { color: #fff; margin-top: 12px; font-size: 14px; }
+.lb-close { position: absolute; top: 12px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .15); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; }
+body.lb-open { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .float-cta .fc-call { animation: none; } }
+@media (max-width: 1080px) {
+  .uses, .gallery { grid-template-columns: repeat(2, 1fr); }
+  .spec-grid, .video-grid { grid-template-columns: 1fr; gap: 36px; }
+  .spec-media { max-width: 520px; }
+  .order { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .header-call.btn-mess { display: none; }
+  .site-nav .btn-mess.nav-call { display: inline-flex; }
+  .float-cta { display: none; }
+  .mobile-bar.two { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .mobile-bar.two a { flex-direction: row; justify-content: center; gap: 8px; padding: 13px 6px; font-size: 14px; }
+  .mobile-bar.two a.mess { background: #0a7cff; color: #fff; }
+}
+@media (max-width: 600px) {
+  .features { grid-template-columns: 1fr; }
+  .uses { gap: 14px; }
+  .use figcaption { padding: 12px 12px 14px; }
+  .use figcaption strong { font-size: 15px; }
+  .use figcaption span { font-size: 13px; }
+  .gallery { gap: 12px; }
+  .order { padding: 30px 22px; }
+  .order-btn { font-size: 17px; padding: 12px 16px; }
+  .spec th, .spec td { padding: 12px 14px; font-size: 14px; }
+  .hero .actions .btn { width: 100%; }
+}

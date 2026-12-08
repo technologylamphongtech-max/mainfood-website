@@ -1,31 +1,14 @@
-DANH SÁCH ẢNH CẦN THÊM VÀO THƯ MỤC images/
-(đặt đúng tên file, định dạng .jpg; ảnh sẽ tự hiện vào đúng vị trí)
-Nên nén ảnh trước khi đưa lên (mỗi ảnh dưới ~300 KB, ví dụ dùng squoosh.app hoặc tinypng.com).
-Khi chưa có ảnh, ô ảnh hiện nền kem có biểu tượng dao nĩa.
+ẢNH TRÊN WEBSITE (ảnh thật của MainFood, lấy từ thư viện Google Drive "Chà bông cá lóc")
+Thay ảnh: ghi đè file cùng tên, nén dưới ~300 KB.
 
-TRANG CHỦ
-  hero.jpg                         Ảnh món chủ đạo (dọc hoặc vuông, ~1200x1300)
-  gioi-thieu-1.jpg ... gioi-thieu-4.jpg   Bếp / nguyên liệu / đóng gói / món ăn (vuông ~800x800)
-
-DANH MỤC (trang chủ)   ảnh dọc ~800x1000
-  mon-com-van-phong.jpg  mon-banh-mi.jpg  mon-gia-dinh.jpg  do-uong.jpg
-
-MÓN ĂN (thực đơn, món nổi bật, trang chi tiết)   ~1000x1000 hoặc ngang 4:3
-  com-suon-nuong.jpg  com-ga-xoi-mo.jpg  com-van-phong.jpg
-  banh-mi-thit-nuong.jpg  cupcake-vani.jpg  banh-socola.jpg
-  thit-kho-tau.jpg  canh-chua-ca.jpg  combo-gia-dinh.jpg
-
-GIỚI THIỆU
-  doi-ngu.jpg            Ảnh đội ngũ hoặc bếp (ngang ~1200x1000)
-
-KHUYẾN MÃI   ngang ~1200x700
-  km-combo-gia-dinh.jpg  km-com-van-phong.jpg  km-banh-mi.jpg  km-giao-hang.jpg
-
-BLOG   ngang ~1200x800
-  blog-vani.jpg  blog-trung.jpg  blog-fondant.jpg  blog-tinh-chat.jpg  blog-socola.jpg  blog-cupcake.jpg
-
-Tên ảnh của món / bài viết / khuyến mãi có thể đổi trong js/data.js (trường "anh").
-
-ĐẶC SẢN (sản phẩm được chứng nhận ISO 22000 & HACCP)
-  mon-dac-san.jpg (danh mục, dọc ~800x1000)
-  cha-bong.jpg  ruoc-ca.jpg  kho-bo.jpg  gio-chan-ga.jpg   (~1000x1000)
+cbcl-san-pham.jpg   Ảnh lớn đầu trang (túi sản phẩm + gói nhỏ)          – IMG_5367
+cbcl-bat.jpg        Mục Đặc điểm (bát chà bông)                        – IMG_5381
+cbcl-ben-trong.jpg  Mục Quy cách (bên trong túi, cắt từ IMG_5403)
+cbcl-com.jpg        Gợi ý: rắc lên cơm                                 – IMG_5293
+cbcl-la-chuoi.jpg   Gợi ý: ăn kèm cháo                                 – IMG_5384
+cbcl-mon-goi.jpg    Gợi ý: trộn gỏi, salad                             – IMG_5383
+cbcl-poster.jpg     Gợi ý: bánh mì / ăn trực tiếp, ảnh chờ của video   – IMG_5382
+cbcl-thong-so.jpg, cbcl-dac-diem.jpg, cbcl-cong-dung.jpg, cbcl-goi-y.jpg  Mục Hình ảnh – IMG_5401..5404
+chung-nhan-iso-22000.jpg, chung-nhan-haccp.jpg   Giấy chứng nhận
+../media/cha-bong-ca-loc.mp4   Video sản phẩm (video.mp4)
+cbcl-video-poster.jpg  Ảnh chờ video (cắt ngang từ IMG_5381)
